@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { Container } from "../../../../components/ui";
 import promoImage from "../../../../assets/living-room-sofa.jpg";
 
-// Christmas & New Year offer: 10% off storstädning booked 2 Dec 2026 – 20 Jan 2027.
+// Christmas & New Year offer: 20% off storstädning booked 2 Dec 2026 – 20 Jan 2027.
 // Remove this section (and home.holidayPromo in the locales) once the offer is over.
 const OFFER_ENDS = new Date("2027-01-20T23:59:59+01:00").getTime();
 
